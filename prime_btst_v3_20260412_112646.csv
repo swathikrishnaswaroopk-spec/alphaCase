@@ -1,0 +1,11 @@
+date,sector,type,w_quad,w_rsr,d_quad,d_rsr,d_rsm,score,label,action,btst_flag,prime_stocks
+30-Mar-2026,Energy,Sectoral,Leading,108.84,Leading,100.99,100.92,10,CONFIRMED LEADER,🟢 Full position,🔥 PRIME,
+23-Mar-2026,Pharma,Sectoral,Leading,108.56,Leading,100.83,101.21,10,CONFIRMED LEADER,🟢 Full position,🔥 PRIME,LUPIN(RS:102.83) | DRREDDY(RS:101.15)
+23-Mar-2026,Energy,Sectoral,Leading,109.5,Leading,101.16,100.23,10,CONFIRMED LEADER,🟢 Full position,🔥 PRIME,
+23-Mar-2026,Healthcare,Sectoral,Leading,107.73,Leading,100.63,101.38,10,CONFIRMED LEADER,🟢 Full position,🔥 PRIME,
+19-Mar-2026,Media,Sectoral,Leading,101.56,Leading,101.47,101.71,10,CONFIRMED LEADER,🟢 Full position,🔥 PRIME,
+19-Mar-2026,Infra,Sectoral,Leading,102.51,Leading,100.15,100.36,10,CONFIRMED LEADER,🟢 Full position,🔥 PRIME,
+10-Mar-2026,Media,Sectoral,Leading,101.17,Leading,100.16,101.2,10,CONFIRMED LEADER,🟢 Full position,🔥 PRIME,
+09-Mar-2026,Pharma,Sectoral,Leading,104.59,Leading,103.78,100.6,10,CONFIRMED LEADER,🟢 Full position,🔥 PRIME,DRREDDY(RS:102.92)
+09-Mar-2026,Energy,Sectoral,Leading,106.47,Leading,101.52,100.5,10,CONFIRMED LEADER,🟢 Full position,🔥 PRIME,
+09-Mar-2026,Healthcare,Sectoral,Leading,104.45,Leading,103.4,100.38,10,CONFIRMED LEADER,🟢 Full position,🔥 PRIME,
